@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": "Planta Solar Norte",
+    "location": "Buga, Valle",
+    "capacity": 500,
+    "status": "Activo",
+    "description": "Instalacion industrial de alta eficiencia con 1500 paneles monocristalinos."
+  },
+  {
+    "id": 2,
+    "name": "Residencial El Lago",
+    "location": "Cali, Valle",
+    "capacity": 15,
+    "status": "Mantenimiento",
+    "description": "Limpieza de inversores y revision de cableado estructural en tejado."
+  },
+  {
+    "id": 3,
+    "name": "Centro Comercial Arboleda",
+    "location": "Pereira, Risaralda",
+    "capacity": 120,
+    "status": "Activo",
+    "description": "Sistema de autoconsumo para zonas comunes y parqueaderos."
+  },
+  {
+    "id": 4,
+    "name": "Granja Solar Palmira",
+    "location": "Palmira, Valle",
+    "capacity": 850,
+    "status": "Pendiente",
+    "description": "Proyecto en fase de montaje de estructuras y soportes de suelo."
+  },
+  {
+    "id": 5,
+    "name": "Hotel del Mar",
+    "location": "Santa Marta, Magdalena",
+    "capacity": 45,
+    "status": "Activo",
+    "description": "Instalacion hibrida con almacenamiento en baterias para respaldo nocturno."
+  },
+  {
+    "id": 6,
+    "name": "Campus Universitario Univalle",
+    "location": "Cali, Valle",
+    "capacity": 200,
+    "status": "Activo",
+    "description": "Laboratorio vivo de energia solar para la facultad de ingenieria."
+  },
+  {
+    "id": 7,
+    "name": "Condominio Pance",
+    "location": "Cali, Valle",
+    "capacity": 8,
+    "status": "Mantenimiento",
+    "description": "Actualizacion de microinversores y optimizacion de sombreado."
+  },
+  {
+    "id": 8,
+    "name": "Fabrica de Textiles",
+    "location": "Medellin, Antioquia",
+    "capacity": 350,
+    "status": "Pendiente",
+    "description": "Esperando conexion a la red por parte del operador local."
+  },
+  {
+    "id": 9,
+    "name": "Hospital Regional",
+    "location": "Pasto, Narino",
+    "capacity": 60,
+    "status": "Activo",
+    "description": "Sistema de emergencia para areas criticas y climatizacion."
+  },
+  {
+    "id": 10,
+    "name": "Supermercado Mercatodo",
+    "location": "Armenia, Quindio",
+    "capacity": 90,
+    "status": "Activo",
+    "description": "Reduccion de huella de carbono mediante 280 paneles bifaciales."
+  },
+  {
+    "id": 11,
+    "name": "Agricola Los Llanos",
+    "location": "Villavicencio, Meta",
+    "capacity": 110,
+    "status": "Mantenimiento",
+    "description": "Reparacion de trackers por danos climaticos."
+  },
+  {
+    "id": 12,
+    "name": "Edificio Corporativo Sky",
+    "location": "Bogota, D.C.",
+    "capacity": 30,
+    "status": "Activo",
+    "description": "Paneles integrados en fachada para diseno arquitectonico sostenible."
+  },
+  {
+    "id": 13,
+    "name": "Parqueaderos Publicos",
+    "location": "Manizales, Caldas",
+    "capacity": 25,
+    "status": "Pendiente",
+    "description": "Instalacion de pergolas solares para carga de vehiculos electricos."
+  },
+  {
+    "id": 14,
+    "name": "Zona Franca Occidente",
+    "location": "Mosquera, Cundinamarca",
+    "capacity": 1200,
+    "status": "Activo",
+    "description": "Proyecto grande de la zona con inyeccion directa a media tension."
+  },
+  {
+    "id": 15,
+    "name": "Institucion Educativa Rural",
+    "location": "Buenaventura, Valle",
+    "capacity": 12,
+    "status": "Activo",
+    "description": "Sistema off-grid para garantizar conectividad en zona remota."
+  },
+  {
+    "id": 16,
+    "name": "Almacen de Cadena",
+    "location": "Popayan, Cauca",
+    "capacity": 75,
+    "status": "Mantenimiento",
+    "description": "Revision preventiva anual de protecciones de corriente continua."
+  },
+  {
+    "id": 17,
+    "name": "Club Campestre",
+    "location": "Jamundi, Valle",
+    "capacity": 40,
+    "status": "Activo",
+    "description": "Climatizacion de piscinas mediante colectores termicos e hibridos."
+  },
+  {
+    "id": 18,
+    "name": "Planta de Tratamiento de Aguas",
+    "location": "Yumbo, Valle",
+    "capacity": 180,
+    "status": "Pendiente",
+    "description": "Fase final de cableado de strings y monitoreo remoto."
+  },
+  {
+    "id": 19,
+    "name": "Bodega Logistica Sur",
+    "location": "Guarne, Antioquia",
+    "capacity": 400,
+    "status": "Activo",
+    "description": "Aprovechamiento de 2500m2 de techado industrial."
+  },
+  {
+    "id": 20,
+    "name": "Centro de Datos Tech",
+    "location": "Chia, Cundinamarca",
+    "capacity": 150,
+    "status": "Activo",
+    "description": "Suministro complementario para servidores con alta redundancia."
+  },
+  {
+    "id": 21,
+    "name": "Parque Industrial Verde",
+    "location": "Soacha, Cundinamarca",
+    "capacity": 260,
+    "status": "Pendiente",
+    "description": "Proyecto en etapa de compra de inversores y tableros."
+  },
+  {
+    "id": 22,
+    "name": "Tejados La Montana",
+    "location": "Tunja, Boyaca",
+    "capacity": 55,
+    "status": "Mantenimiento",
+    "description": "Cambio de protecciones AC y ajuste de puesta a tierra."
+  },
+  {
+    "id": 23,
+    "name": "Terminal de Transporte",
+    "location": "Neiva, Huila",
+    "capacity": 95,
+    "status": "Activo",
+    "description": "Sistema para alimentar iluminacion de salas y oficinas."
+  },
+  {
+    "id": 24,
+    "name": "EcoHotel Sierra",
+    "location": "Minca, Magdalena",
+    "capacity": 28,
+    "status": "Pendiente",
+    "description": "Pendiente instalacion de baterias para respaldo en la noche."
+  },
+  {
+    "id": 25,
+    "name": "Plaza Central",
+    "location": "Ibague, Tolima",
+    "capacity": 130,
+    "status": "Activo",
+    "description": "Sistema mixto para areas comunes y refrigeracion comercial."
+  },
+  {
+    "id": 26,
+    "name": "Hospital San Lucas",
+    "location": "Monteria, Cordoba",
+    "capacity": 88,
+    "status": "Mantenimiento",
+    "description": "Mantenimiento de inversores y limpieza de paneles."
+  },
+  {
+    "id": 27,
+    "name": "Colegio Nuevo Horizonte",
+    "location": "Sincelejo, Sucre",
+    "capacity": 35,
+    "status": "Activo",
+    "description": "Sistema educativo para reducir costos de energia diurna."
+  },
+  {
+    "id": 28,
+    "name": "Bodega Puerto Seco",
+    "location": "Cucuta, Norte de Santander",
+    "capacity": 310,
+    "status": "Pendiente",
+    "description": "Esperando permisos finales para energizacion del proyecto."
+  },
+  {
+    "id": 29,
+    "name": "Mercado Popular",
+    "location": "Barranquilla, Atlantico",
+    "capacity": 72,
+    "status": "Activo",
+    "description": "Instalacion para consumo propio de locales y pasillos."
+  },
+  {
+    "id": 30,
+    "name": "Centro Deportivo Solar",
+    "location": "Cartagena, Bolivar",
+    "capacity": 140,
+    "status": "Mantenimiento",
+    "description": "Revision general por aumento de temperatura en inversores."
+  }
+]
